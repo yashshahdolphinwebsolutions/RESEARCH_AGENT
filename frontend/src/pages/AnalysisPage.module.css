@@ -1,0 +1,28 @@
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.confidenceCard { margin-bottom: 1.5rem; }
+
+.scoreRow {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.scoreVal {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 0.25rem;
+}
+
+.results { display: flex; flex-direction: column; }
